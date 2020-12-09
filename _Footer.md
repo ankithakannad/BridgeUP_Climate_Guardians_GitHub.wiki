@@ -1,2 +1,1 @@
-Climate Guardians
-BridgeUP: STEM 2020 - 21
+Climate Guardians, BridgeUP: STEM Internship 2020 - 21
